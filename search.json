@@ -1,24 +1,94 @@
 [
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "Niklas Houba, Giovanni Giarda, Lorenzo Speri. SlotFlow: Amortized Trans-Dimensional Inference with Slot-Based Normalizing Flows. arXiv:2511.23228 PDF | Code\nNiklas Houba. Deep source separation of overlapping gravitational-wave signals and non-stationary noise artifacts. arXiv:2503.10398 PDF\nAaron D. Johnson, Javier Roulet, Katerina Chatziioannou, Michele Vallisneri, Chris G. Trejo, Kyle A. Gersbach. PETRA: From the LISA global fit to a catalog of Galactic binaries. Phys. Rev. D., 112, 2 PDF"
+    "text": "We are committed pushing the frontier of gravitational-wave astronomy across the spectrum—combining space-based LISA observations with nanohertz pulsar timing array science, developing innovative analysis techniques across these complementary observational domains, and building a comprehensive understanding of gravitational wave sources across cosmic history."
   },
   {
-    "objectID": "publications.html#section",
-    "href": "publications.html#section",
-    "title": "Publications",
-    "section": "",
-    "text": "Niklas Houba, Giovanni Giarda, Lorenzo Speri. SlotFlow: Amortized Trans-Dimensional Inference with Slot-Based Normalizing Flows. arXiv:2511.23228 PDF | Code\nNiklas Houba. Deep source separation of overlapping gravitational-wave signals and non-stationary noise artifacts. arXiv:2503.10398 PDF\nAaron D. Johnson, Javier Roulet, Katerina Chatziioannou, Michele Vallisneri, Chris G. Trejo, Kyle A. Gersbach. PETRA: From the LISA global fit to a catalog of Galactic binaries. Phys. Rev. D., 112, 2 PDF"
+    "objectID": "research.html#lisa-space-mission",
+    "href": "research.html#lisa-space-mission",
+    "title": "Research",
+    "section": "LISA space mission",
+    "text": "LISA space mission\nThe Laser Interferometer Space Antenna (LISA) mission is a next-generation space observatory designed to detect gravitational waves from massive cosmic events across the universe. Using three spacecraft separated by millions of kilometers, LISA will measure tiny distortions in spacetime with unprecedented precision. Led by the European Space Agency in collaboration with NASA, the mission will open a new window into black holes, galaxy formation, and fundamental physics."
   },
   {
-    "objectID": "publications.html#section-1",
-    "href": "publications.html#section-1",
-    "title": "Publications",
-    "section": "2024",
-    "text": "2024\nNiklas Houba, Jean-Baptiste Bayle, Michele Vallisneri. Robust Bayesian inference with gapped LISA data using all-in-one TDI-∞. arXiv:2412.20793 PDF\nStefan H. Strub, Luigi Ferraioli, Cédric Schmelzbach, Simon C. Stähler, Domenico Giardini. Global Analysis of LISA Data with Galactic Binaries and Massive Black Hole Binaries. Phys. Rev. D., 110, 2 PDF | Code"
+    "objectID": "people/radisch-maria.html",
+    "href": "people/radisch-maria.html",
+    "title": "Radisch, Maria",
+    "section": "",
+    "text": "Add Description"
+  },
+  {
+    "objectID": "people/badaracco-giada.html",
+    "href": "people/badaracco-giada.html",
+    "title": "Badaracco, Giada",
+    "section": "",
+    "text": "Giada is a PhD student in the Gravitational Physics Group at ETH Zürich. Since joining the Swiss LISA Data Processing Center in 2026, she has been developing machine learning and statistical inference methods for gravitational-wave data analysis, with a particular focus on amortized posterior inference for gravitational-wave signals using conditional generative AI."
+  },
+  {
+    "objectID": "people/strub-stefan.html",
+    "href": "people/strub-stefan.html",
+    "title": "Strub, Stefan, Dr.",
+    "section": "",
+    "text": "Add Description"
+  },
+  {
+    "objectID": "people/bhardwaj-uddipta.html",
+    "href": "people/bhardwaj-uddipta.html",
+    "title": "Bhardwaj, Uddipta, Dr.",
+    "section": "",
+    "text": "Add Description"
+  },
+  {
+    "objectID": "people/piras-davide.html",
+    "href": "people/piras-davide.html",
+    "title": "Piras, Davide, Dr.",
+    "section": "",
+    "text": "After obtaining his PhD from the interdisciplinary Centre for Doctoral Training in Data Intensive Science at UCL, Davide was a Research Fellow in the CosmoParticle initiative, and then a postdoctoral researcher at the University of Geneva working at the intersection of ML and theoretical physics. In 2026, he joined the ETHZ Space Centre to continue working on the development of ML algorithms for space missions like LISA."
+  },
+  {
+    "objectID": "people/grimm-simon.html",
+    "href": "people/grimm-simon.html",
+    "title": "Grimm, Simon, Dr.",
+    "section": "",
+    "text": "Dr. Simon Grimm obtained his PhD in 2015 from the Institute for Computational Science at the University of Zürich, Switzerland, specializing in the development of high-performance computational methods for astrophysics.\nFollowing his doctoral studies, he served as a Senior Researcher (Oberassistent) at the Center for Space and Habitability at the University of Bern, where he also contributed his expertise as a GPU computing specialist for the university-wide supercomputing team, UBELIX. From 2023 to 2026, Simon continued his research as a Senior Researcher, splitting his time between the Exoplanetary Interiors group at ETH Zürich and the Planet Formation group at the University of Zürich.\nIn 2026, Simon joined the ETH Zürich Space Hub as a Software Engineer, where he is currently part of the Swiss LISA Data Processing Center. He is the lead author of several widely used simulation codes, including GENGA (a GPU-accelerated N-body integrator for planetary dynamics) and HELIOS-K (a high-performance opacity calculator for exoplanetary atmospheres)."
+  },
+  {
+    "objectID": "people/tiwari-shubhanshu.html",
+    "href": "people/tiwari-shubhanshu.html",
+    "title": "Tiwari, Shubhanshu, Dr.",
+    "section": "",
+    "text": "Add Description"
+  },
+  {
+    "objectID": "people/houba-niklas.html",
+    "href": "people/houba-niklas.html",
+    "title": "Houba, Niklas, Dr.",
+    "section": "",
+    "text": "Add Description"
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Used Software",
+    "section": "",
+    "text": "A deep learning framework for amortized trans-dimensional inference using slot-based conditional normalizing flows.\nhttps://github.com/nhouba/slotflow-inference\nhttps://arxiv.org/abs/2511.23228\nAuthor: Niklas Houba\n\n\n\nhttps://github.com/dpcatch/HBGB\nAuthor: Arianna Renzini\n\n\n\nPackage to estimate the galactic confusion noise for LISA.\nhttps://github.com/dpcatch/GBconfusion\nAuthor: Alice Cravioglio\n\n\n\nPipeline for searching Galactic Binaries (GBs) in Mojito/LDC-style LISA data\nhttps://arxiv.org/pdf/2403.15318\nhttps://github.com/stefanstrub/GlobalGB\nAuthor: Stefan Strub"
+  },
+  {
+    "objectID": "software.html#codes-developed-at-dpcatch",
+    "href": "software.html#codes-developed-at-dpcatch",
+    "title": "Used Software",
+    "section": "",
+    "text": "A deep learning framework for amortized trans-dimensional inference using slot-based conditional normalizing flows.\nhttps://github.com/nhouba/slotflow-inference\nhttps://arxiv.org/abs/2511.23228\nAuthor: Niklas Houba\n\n\n\nhttps://github.com/dpcatch/HBGB\nAuthor: Arianna Renzini\n\n\n\nPackage to estimate the galactic confusion noise for LISA.\nhttps://github.com/dpcatch/GBconfusion\nAuthor: Alice Cravioglio\n\n\n\nPipeline for searching Galactic Binaries (GBs) in Mojito/LDC-style LISA data\nhttps://arxiv.org/pdf/2403.15318\nhttps://github.com/stefanstrub/GlobalGB\nAuthor: Stefan Strub"
+  },
+  {
+    "objectID": "software.html#other-codes",
+    "href": "software.html#other-codes",
+    "title": "Used Software",
+    "section": "Other Codes",
+    "text": "Other Codes\n\nGeemoo\nGPU-accelerated multi-source global fit pipeline for LISA data\nhttps://arxiv.org/abs/2501.10277\n\n\nErebor\nGPU-accelerated multi-source global fit pipeline for LISA data\nhttps://lisa-analysis-tools.github.io/lisa-analysis-tools\nhttps://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.024060\nhttps://arxiv.org/abs/2405.04690\n\n\nGlass\nhttps://arxiv.org/abs/2301.03673"
   },
   {
     "objectID": "people.html",
@@ -63,23 +133,9 @@
     "text": "Collaborators\n\n\n\n\n\n\n\n\n\n\nGiardini, Domenico, Prof.Dr.\n\n\n\nCollaborator\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRobertsson, Johan, Prof.Dr.\n\n\n\nCollaborator\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "people/giarda-giovanni.html",
-    "href": "people/giarda-giovanni.html",
-    "title": "Giarda, Giovanni",
-    "section": "",
-    "text": "Giovanni is a PhD student in the Gravitational Physics Group at ETH Zürich. Since joining the Swiss LISA Data Processing Center in 2025, he has been developing machine learning and statistical inference methods for gravitational-wave data analysis, with a particular focus on simulation-based transdimensional inference and neural source-separation techniques."
-  },
-  {
-    "objectID": "people/tiwari-shubhanshu.html",
-    "href": "people/tiwari-shubhanshu.html",
-    "title": "Tiwari, Shubhanshu, Dr.",
-    "section": "",
-    "text": "Add Description"
-  },
-  {
-    "objectID": "people/strub-stefan.html",
-    "href": "people/strub-stefan.html",
-    "title": "Strub, Stefan, Dr.",
+    "objectID": "people/robertsson-johan.html",
+    "href": "people/robertsson-johan.html",
+    "title": "Robertsson, Johan, Prof.Dr.",
     "section": "",
     "text": "Add Description"
   },
@@ -91,11 +147,11 @@
     "text": "Add Description"
   },
   {
-    "objectID": "people/vinzens-claudia.html",
-    "href": "people/vinzens-claudia.html",
-    "title": "Vinzens, Claudia",
+    "objectID": "people/giarda-giovanni.html",
+    "href": "people/giarda-giovanni.html",
+    "title": "Giarda, Giovanni",
     "section": "",
-    "text": "Add Description"
+    "text": "Giovanni is a PhD student in the Gravitational Physics Group at ETH Zürich. Since joining the Swiss LISA Data Processing Center in 2025, he has been developing machine learning and statistical inference methods for gravitational-wave data analysis, with a particular focus on simulation-based transdimensional inference and neural source-separation techniques."
   },
   {
     "objectID": "people/vallisneri-michele.html",
@@ -105,9 +161,9 @@
     "text": "Add Description"
   },
   {
-    "objectID": "people/giardini-domenico.html",
-    "href": "people/giardini-domenico.html",
-    "title": "Giardini, Domenico, Prof.Dr.",
+    "objectID": "people/vinzens-claudia.html",
+    "href": "people/vinzens-claudia.html",
+    "title": "Vinzens, Claudia",
     "section": "",
     "text": "Add Description"
   },
@@ -119,87 +175,31 @@
     "text": "Add Description"
   },
   {
-    "objectID": "software.html",
-    "href": "software.html",
-    "title": "Used Software",
-    "section": "",
-    "text": "A deep learning framework for amortized trans-dimensional inference using slot-based conditional normalizing flows.\nhttps://github.com/nhouba/slotflow-inference\nhttps://arxiv.org/abs/2511.23228\nAuthor: Niklas Houba\n\n\n\nhttps://github.com/dpcatch/HBGB\nAuthor: Arianna Renzini\n\n\n\nPackage to estimate the galactic confusion noise for LISA.\nhttps://github.com/dpcatch/GBconfusion\nAuthor: Alice Cravioglio\n\n\n\nPipeline for searching Galactic Binaries (GBs) in Mojito/LDC-style LISA data\nhttps://arxiv.org/pdf/2403.15318\nhttps://github.com/stefanstrub/GlobalGB\nAuthor: Stefan Strub"
-  },
-  {
-    "objectID": "software.html#codes-developed-at-dpcatch",
-    "href": "software.html#codes-developed-at-dpcatch",
-    "title": "Used Software",
-    "section": "",
-    "text": "A deep learning framework for amortized trans-dimensional inference using slot-based conditional normalizing flows.\nhttps://github.com/nhouba/slotflow-inference\nhttps://arxiv.org/abs/2511.23228\nAuthor: Niklas Houba\n\n\n\nhttps://github.com/dpcatch/HBGB\nAuthor: Arianna Renzini\n\n\n\nPackage to estimate the galactic confusion noise for LISA.\nhttps://github.com/dpcatch/GBconfusion\nAuthor: Alice Cravioglio\n\n\n\nPipeline for searching Galactic Binaries (GBs) in Mojito/LDC-style LISA data\nhttps://arxiv.org/pdf/2403.15318\nhttps://github.com/stefanstrub/GlobalGB\nAuthor: Stefan Strub"
-  },
-  {
-    "objectID": "software.html#other-codes",
-    "href": "software.html#other-codes",
-    "title": "Used Software",
-    "section": "Other Codes",
-    "text": "Other Codes\n\nGeemoo\nGPU-accelerated multi-source global fit pipeline for LISA data\nhttps://arxiv.org/abs/2501.10277\n\n\nErebor\nGPU-accelerated multi-source global fit pipeline for LISA data\nhttps://lisa-analysis-tools.github.io/lisa-analysis-tools\nhttps://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.024060\nhttps://arxiv.org/abs/2405.04690\n\n\nGlass\nhttps://arxiv.org/abs/2301.03673"
-  },
-  {
-    "objectID": "people/grimm-simon.html",
-    "href": "people/grimm-simon.html",
-    "title": "Grimm, Simon, Dr.",
-    "section": "",
-    "text": "Dr. Simon Grimm obtained his PhD in 2015 from the Institute for Computational Science at the University of Zürich, Switzerland, specializing in the development of high-performance computational methods for astrophysics.\nFollowing his doctoral studies, he served as a Senior Researcher (Oberassistent) at the Center for Space and Habitability at the University of Bern, where he also contributed his expertise as a GPU computing specialist for the university-wide supercomputing team, UBELIX. From 2023 to 2026, Simon continued his research as a Senior Researcher, splitting his time between the Exoplanetary Interiors group at ETH Zürich and the Planet Formation group at the University of Zürich.\nIn 2026, Simon joined the ETH Zürich Space Hub as a Software Engineer, where he is currently part of the Swiss LISA Data Processing Center. He is the lead author of several widely used simulation codes, including GENGA (a GPU-accelerated N-body integrator for planetary dynamics) and HELIOS-K (a high-performance opacity calculator for exoplanetary atmospheres)."
-  },
-  {
-    "objectID": "people/houba-niklas.html",
-    "href": "people/houba-niklas.html",
-    "title": "Houba, Niklas, Dr.",
+    "objectID": "people/giardini-domenico.html",
+    "href": "people/giardini-domenico.html",
+    "title": "Giardini, Domenico, Prof.Dr.",
     "section": "",
     "text": "Add Description"
   },
   {
-    "objectID": "people/radisch-maria.html",
-    "href": "people/radisch-maria.html",
-    "title": "Radisch, Maria",
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "Add Description"
+    "text": "Niklas Houba, Giovanni Giarda, Lorenzo Speri. SlotFlow: Amortized Trans-Dimensional Inference with Slot-Based Normalizing Flows. arXiv:2511.23228 PDF | Code\nNiklas Houba. Deep source separation of overlapping gravitational-wave signals and non-stationary noise artifacts. arXiv:2503.10398 PDF\nAaron D. Johnson, Javier Roulet, Katerina Chatziioannou, Michele Vallisneri, Chris G. Trejo, Kyle A. Gersbach. PETRA: From the LISA global fit to a catalog of Galactic binaries. Phys. Rev. D., 112, 2 PDF"
   },
   {
-    "objectID": "people/badaracco-giada.html",
-    "href": "people/badaracco-giada.html",
-    "title": "Badaracco, Giada",
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
     "section": "",
-    "text": "Giada is a PhD student in the Gravitational Physics Group at ETH Zürich. Since joining the Swiss LISA Data Processing Center in 2026, she has been developing machine learning and statistical inference methods for gravitational-wave data analysis, with a particular focus on amortized posterior inference for gravitational-wave signals using conditional generative AI."
+    "text": "Niklas Houba, Giovanni Giarda, Lorenzo Speri. SlotFlow: Amortized Trans-Dimensional Inference with Slot-Based Normalizing Flows. arXiv:2511.23228 PDF | Code\nNiklas Houba. Deep source separation of overlapping gravitational-wave signals and non-stationary noise artifacts. arXiv:2503.10398 PDF\nAaron D. Johnson, Javier Roulet, Katerina Chatziioannou, Michele Vallisneri, Chris G. Trejo, Kyle A. Gersbach. PETRA: From the LISA global fit to a catalog of Galactic binaries. Phys. Rev. D., 112, 2 PDF"
   },
   {
-    "objectID": "people/robertsson-johan.html",
-    "href": "people/robertsson-johan.html",
-    "title": "Robertsson, Johan, Prof.Dr.",
-    "section": "",
-    "text": "Add Description"
-  },
-  {
-    "objectID": "people/bhardwaj-uddipta.html",
-    "href": "people/bhardwaj-uddipta.html",
-    "title": "Bhardwaj, Uddipta, Dr.",
-    "section": "",
-    "text": "Add Description"
-  },
-  {
-    "objectID": "people/piras-davide.html",
-    "href": "people/piras-davide.html",
-    "title": "Piras, Davide, Dr.",
-    "section": "",
-    "text": "After obtaining his PhD from the interdisciplinary Centre for Doctoral Training in Data Intensive Science at UCL, Davide was a Research Fellow in the CosmoParticle initiative, and then a postdoctoral researcher at the University of Geneva working at the intersection of ML and theoretical physics. In 2026, he joined the ETHZ Space Centre to continue working on the development of ML algorithms for space missions like LISA."
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "We are committed pushing the frontier of gravitational-wave astronomy across the spectrum—combining space-based LISA observations with nanohertz pulsar timing array science, developing innovative analysis techniques across these complementary observational domains, and building a comprehensive understanding of gravitational wave sources across cosmic history."
-  },
-  {
-    "objectID": "research.html#lisa-space-mission",
-    "href": "research.html#lisa-space-mission",
-    "title": "Research",
-    "section": "LISA space mission",
-    "text": "LISA space mission\nThe Laser Interferometer Space Antenna (LISA) mission is a next-generation space observatory designed to detect gravitational waves from massive cosmic events across the universe. Using three spacecraft separated by millions of kilometers, LISA will measure tiny distortions in spacetime with unprecedented precision. Led by the European Space Agency in collaboration with NASA, the mission will open a new window into black holes, galaxy formation, and fundamental physics."
+    "objectID": "publications.html#section-1",
+    "href": "publications.html#section-1",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\nNiklas Houba, Jean-Baptiste Bayle, Michele Vallisneri. Robust Bayesian inference with gapped LISA data using all-in-one TDI-∞. arXiv:2412.20793 PDF\nStefan H. Strub, Luigi Ferraioli, Cédric Schmelzbach, Simon C. Stähler, Domenico Giardini. Global Analysis of LISA Data with Galactic Binaries and Massive Black Hole Binaries. Phys. Rev. D., 110, 2 PDF | Code"
   }
 ]
